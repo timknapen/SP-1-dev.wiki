@@ -25,3 +25,9 @@ The USB connector is wired for battery charging and the data lines are connected
 
 ### MIDI / PO sync
 A second headphone jack can be used for MIDI or Pocket Operator sync.
+
+
+
+## Pinout
+
+The full pinout is here: [stem player pins](https://github.com/timknapen/SP-1-dev/blob/main/src/stemplayer_pins.h)
