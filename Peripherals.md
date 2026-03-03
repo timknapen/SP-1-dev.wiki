@@ -17,5 +17,8 @@ SAADC setup for reading ladders, faders and battery level.
 ## [eMMC](emmc)
 Communicating with the on board eMMC flash memory.
 
-## [Battery charger](battery charger)
-Interfacing with the BQ24232
+## [Battery charger](battery_charger)
+Interfacing with the BQ24232 battery charger.
+
+## [Bluetooth module](bt_module)
+Interfacing with the
