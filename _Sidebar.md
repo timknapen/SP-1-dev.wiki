@@ -1,0 +1,2 @@
+[Home](./)
+[Hardware overview](./Peripherals)
