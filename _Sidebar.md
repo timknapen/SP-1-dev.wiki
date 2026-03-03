@@ -1,2 +1,3 @@
-[Home](./)
-[Hardware overview](./Peripherals)
+# [Home](./)
+
+# [Hardware overview](./Peripherals)
