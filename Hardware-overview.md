@@ -12,7 +12,7 @@
 The main mcu in stem player is the wonderful nRF52840, which surprisingly isn't used here for its well known BLE capabilities. There is no antenna connected to the MCU on the stem player PCB. All bluetooth functionality is provided by the CYBT-353027-02 module.
 
 ### Audio
-All audio runs over I2S at 48kHz, 24 bit stereo. The main clock for this comes from the 3.07 MHz oscillator marked A0XRD. TAS2505 drives the speaker and is setup and controlled via I2C at address `0x18`. The Cirrus CS42L42 chip drives the headphones, provides the I2S LRCLK and is also setup via I2C. The CYBT-353027-02 Bluetooth/BLE module is controlled via UART.
+All audio runs over I2S at 48kHz, 24 bit stereo. The main clock for this comes from the 3.07 MHz oscillator marked A0XRD. TAS2505 drives the speaker and is setup and controlled via I2C. The Cirrus CS42L42 chip drives the headphones, provides the I2S LRCLK and is also setup via I2C. The CYBT-353027-02 Bluetooth/BLE module is controlled via UART.
 
 ### General IO
 There is only one button that is directly read by the MCU via GPIO: the function "FNC" button. All other buttons are part of a resistor ladder read by 2 ADC pins on the MCU. The play button and the 4 track buttons form the first resistor ladder group. The second group consists of the volume up and down buttons and the forward / reverse buttons. All 8 LEDs are driven directly by the MCU.
