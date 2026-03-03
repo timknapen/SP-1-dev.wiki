@@ -1,3 +1,7 @@
-# [Home](./)
+## [Home](./)
 
-# [Hardware overview](./Peripherals)
+## [Hardware overview](./Hardware-overview)
+
+## [Peripherals](./Peripherals)
+
+### [I2S](./peripherals/i2s)
