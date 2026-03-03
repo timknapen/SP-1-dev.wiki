@@ -1,8 +1,10 @@
-## [Home](./)
+<img src="https://github.com/timknapen/SP-1-dev/icon.png" alt="mr-WEEE illustration" width="64"/>
 
-## [Hardware overview](./Hardware-overview)
+### [Home](./)
 
-## [Peripherals](./Peripherals)
+### [Hardware overview](./Hardware-overview)
+
+### [Peripherals](./Peripherals)
 
 #### [I2S](i2s)
 #### [I2C](i2c)
