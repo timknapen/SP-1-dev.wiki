@@ -2,7 +2,7 @@ Welcome to the SP-1-dev wiki!
 
 Will appear here soon:
 
-- Hardware overview (what are the chips and where to find documentation)
+- [Hardware overview](./Hardware-overview) (what are the chips and where to find documentation)
 - Setting up for development (hooking up your debugger, toolchain setup)
 - Peripherals and examples (basic examples of peripheral setups)
 - Compiling for the SP-1 bootloader (special setup and memory layout for bootloader)
