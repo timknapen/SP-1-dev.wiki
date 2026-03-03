@@ -15,10 +15,10 @@ PWM setup for driving the LEDs.
 SAADC setup for reading ladders, faders and battery level.
 
 ## [eMMC](emmc)
-Communicating with the on board eMMC flash memory.
+Interfacing with the on board eMMC flash memory.
 
 ## [Battery charger](battery_charger)
 Interfacing with the BQ24232 battery charger.
 
 ## [Bluetooth module](bt_module)
-Interfacing with the
+Interfacing with the bluetooth module.
