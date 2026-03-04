@@ -12,4 +12,5 @@
 [PWM](pwm)  
 [SAADC](saadc)  
 [Battery Charger](battery_charger)  
-[Bluetooth module](Bluetooth-Module)
+[Bluetooth module](Bluetooth-Module)  
+*Todo: MIDI and PO Sync*

@@ -22,3 +22,6 @@ Interfacing with the BQ24232 battery charger.
 
 ## [Bluetooth module](Bluetooth-Module)
 Interfacing with the bluetooth module.
+
+## Todo: MIDI / PO sync
+Sending out MIDI or Pocket Operator sync over the second headphone jack
