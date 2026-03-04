@@ -1,4 +1,4 @@
-The SP-1 uses I2S to transfer audio from the main MCU to the two amplifiers and the Bluetooth module.
+SP-1 uses I2S to transfer audio from the main MCU to the two amplifiers and the Bluetooth module.
 
 
 These are the pins used for I2S on the nRF52840 (see stemplayer_pins.h)
