@@ -6,7 +6,7 @@ Will appear here soon:
 
 - [Hardware overview](./Hardware-overview)
 - [Peripherals](./Peripherals)
-- [Setting up for development](./Getting-started) (hooking up your debugger, toolchain setup)
+- [Getting started with development for SP-1](./Getting-started)
 - Compiling for the SP-1 bootloader
     - memory layout and linker setup instructions for bootloader
     - info about setup of clocks and main peripherals for use with bootloader, other gotchas
