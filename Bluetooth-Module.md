@@ -15,7 +15,7 @@ Pinout of the UART interface: (see stemplayer_pins.h)
 
 ```
 
-I haven't worked on the Bluetooth interface yet and tested nothing. More information to come. Help is welcome!
+I haven't worked on the Bluetooth interface yet. More information to come. Help is welcome!
 
 ## Reference
 
