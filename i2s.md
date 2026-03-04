@@ -1,5 +1,3 @@
-# I2S
-
 The SP-1 uses I2S to transfer audio from the main MCU to the two amplifiers and the Bluetooth module.
 
 

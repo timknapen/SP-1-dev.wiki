@@ -1,3 +1,4 @@
+
 ## Main components
 
 - [nRF52840](https://www.nordicsemi.com/Products/nRF52840) - Nordic ARM Cortex M4 32 bit MCU at 64 MHz, 1 MB flash and 256 kB RAM
@@ -9,12 +10,12 @@
 
 ## Overview
 
-The main mcu in stem player is the wonderful [nRF52840](https://www.nordicsemi.com/Products/nRF52840), which surprisingly isn't used here for its well known BLE capabilities. There is no antenna connected to the MCU on the stem player PCB. All bluetooth functionality is provided by the [CYBT-353027-02](https://www.infineon.com/part/CYBT-353027-02) module. 
+The main mcu in stem player is the wonderful [nRF52840](https://www.nordicsemi.com/Products/nRF52840), which surprisingly isn't used here for its well known BLE capabilities. There is no antenna connected to the MCU on the stem player PCB. All bluetooth functionality is provided by the [CYBT-353027-02](bt_module) module. 
 The nRF52840 has an external crystal for the high frequency clock but synthesizes the LFCLK itself.
 
 ### Audio
 
-All audio runs over I2S at 48kHz, 24 bit stereo. The main clock for this comes from the 3.07 MHz oscillator marked A0XRD. [TAS2505](https://www.ti.com/product/TAS2505) drives the speaker and is setup and controlled via I2C. The Cirrus [CS42L42](https://www.cirrus.com/products/cs42l42) chip drives the headphones, provides the I2S LRCLK and is also setup via I2C. The [CYBT-353027-02](https://www.infineon.com/part/CYBT-353027-02) Bluetooth/BLE module is configured via UART, but also receives audio via I2S.
+All audio runs over I2S at 48kHz, 24 bit stereo. The main clock for this comes from the 3.07 MHz oscillator marked A0XRD. [TAS2505](i2c) drives the speaker and is setup and controlled via I2C. The Cirrus [CS42L42](i2c) chip drives the headphones, provides the I2S LRCLK and is also setup via I2C. The [CYBT-353027-02](bt_module) Bluetooth/BLE module is configured via UART, but also receives audio via I2S.
 
 ### General IO
 
@@ -33,7 +34,6 @@ The USB connector is wired for battery charging and the data lines are connected
 A second headphone jack can be used for MIDI or Pocket Operator sync.
 
 
-
 ## Pinout
 
-The full pinout of the MCU for development is here: [stem player pins](https://github.com/timknapen/SP-1-dev/blob/main/src/stemplayer_pins.h)
+The full pinout of the MCU, ready for development is here: [stem player pins](https://github.com/timknapen/SP-1-dev/blob/main/src/stemplayer_pins.h)

@@ -1,13 +1,15 @@
-<img src="https://github.com/timknapen/SP-1-dev/blob/main/icon.png" alt="mr-WEEE illustration" width="64"/>
-
 ### [Home](./)
 
-### [Hardware overview](./Hardware-overview)
+<img src="https://github.com/timknapen/SP-1-dev/blob/main/icon.png" alt="mr-WEEE illustration" width="64"/>
 
-### [Peripherals](./Peripherals)
+
+### [Hardware overview](Hardware-overview)
+
+### [Peripherals](Peripherals)
 
 #### [I2S](i2s)
 #### [I2C](i2c)
 #### [PWM](pwm)
 #### [SAADC](saadc)
 #### [Battery Charger](battery_charger)
+#### [Bluetooth module](bt_module)
