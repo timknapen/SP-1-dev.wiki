@@ -1,11 +1,66 @@
-# I2C setup
 
 I2C is used to interface with the [TAS2505](https://www.ti.com/product/TAS2505) and [CS42L42](https://www.cirrus.com/products/cs42l42) amplifiers.
-To use these amplifiers, you will need to first configure them via I2C.
+To use these amplifiers, you will need to first configure them.
 
 TAS2505 is at I2C address `0x18` and CS42L42 is at `0x48`
 
 The stem player PCB has 4.7K pull up resistors on both SDA and SCL and has been tested to work with nrfx_twim at up to 400kHz.
+
+# CS42L42 
+
+CS42L42 is the amp that drives the headphones in the stem player and provides the I2S LRCLK.
+To use CS42L42 or play any audio over I2S, you will need to configure it via I2C.
+
+CS42L42 is at I2C address `0x48`.
+
+CS42L42 has the ability to act as a mic input, and HSIN- and HSIN+ seem to be correctly setup for this, but there is no audio data path from CS42L42 back to the MCU on the stem player. (ASP_SDOUT is unconnected)
+
+## Minimal examples
+
+All the examples follow the [Cirrus Logic CS42L42 datasheet](https://statics.cirrus.com/pubs/proDatasheet/CS42L42_DS1083F8.pdf). Registers and setup operations are well documented in this datasheet. 
+
+#### CS42L42 setup example
+
+See p.91: 5.1 Power-up sequence
+
+```C
+
+```
+
+#### CS42L42 mute - unmute example
+
+This is an example of how you can mute and unmute CS42L42, for example when playback starts or stops, or when you switch audio between the speaker and headphone out.
+
+```C
+i2c_set_address(I2C_ADDR_CIRRUS);
+
+if(mute){ //mute
+    i2c_write8(0x00, 0x20);
+    i2c_write8(0x01, 0x0D); // 0x2001 HP Control : mute all
+}else{ // unmute
+    i2c_write8(0x00, 0x20);
+    i2c_write8(0x01, 0x01); // 0x2001 unmute headphones
+}
+```
+
+#### CS42L42 request headphone status example
+
+You can ask CS42L42 if headphones are plugged in.  
+See datasheet p.153: 7.9.8 Detect Status 1
+
+```C
+uint8_t response;
+
+i2c_write(0x00, 0x1b);
+i2c_read(0x77, &response, 1); // 0x1b77 Detect Status 1
+
+bool headphone_connected = (response >> 7) & 0x01;
+```
+
+
+## Reference
+
+[CS42L42 datasheet](https://statics.cirrus.com/pubs/proDatasheet/CS42L42_DS1083F8.pdf)
 
 # TAS2505
 
@@ -15,19 +70,25 @@ TAS2505 is used as the headphone amplifier and is at I2C address `0x18`.
 
 ## Examples
 
-All the examples follow the [TAS2505 Application Reference Guide](https://www.ti.com/lit/ug/slau472c/slau472c.pdf) in which all registers are documented. Below is pseudo code with comments on what exactly happens at each step.
+All the examples follow the [TAS2505 Application Reference Guide](https://www.ti.com/lit/ug/slau472c/slau472c.pdf) in which all registers are documented. 
 
 
-# CS42L42 
-
-CS42L42 is the amp that drives the headphones in stem player and provides the I2S LRCLK.
-To use CS42L42 or play any audio over I2S, you will need to configure it via I2C.
-
-CS42L42 is at I2C address `0x48`.
+#### TAS2505 setup example
 
 
-## Examples
+```C
+```
 
-All the examples follow the [Cirrus Logic CS42L42 datasheet](https://statics.cirrus.com/pubs/proDatasheet/CS42L42_DS1083F8.pdf). Registers and setup operations are well documented in the datasheet. 
+### TAS2505 mute - unmute example
 
-Below is pseudo code with comments on what happens at each step.
+```C
+```
+
+
+## Reference
+
+[TAS2505 datasheet](https://www.ti.com/product/TAS2505)
+
+[TAS2505 Application Reference Guide](https://www.ti.com/lit/ug/slau472c/slau472c.pdf)
+
+
