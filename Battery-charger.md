@@ -24,7 +24,7 @@ Pins used for the battery charger:
 ### Outputs
 - `nPGOOD` is an open drain output, and is low when input voltage (USB) is good.
 - `nCHG` is an open drain output, and is low when the battery is charging.
-- `ISET` is the current monitoring output. While charging, the voltage at ISET reflects the actual charging current and can be used to monitor charge current. This pin is connected to a voltage divide on
+- `ISET` is the current monitoring output. While charging, the voltage at ISET reflects the actual charging current and can be used to monitor charge current. This pin is connected to the MCU via a voltage divider.
 
 
 ## Battery level
