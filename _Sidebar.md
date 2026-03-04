@@ -11,6 +11,6 @@
 [I2C](i2c)  
 [PWM](pwm)  
 [SAADC](saadc)  
-[Battery Charger](battery_charger)  
+[Battery Charger](Battery-charger)  
 [Bluetooth module](Bluetooth-Module)  
 *Todo: MIDI and PO Sync*
