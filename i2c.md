@@ -1,5 +1,5 @@
 
-I2C is used to interface with the [TAS2505](https://www.ti.com/product/TAS2505) and [CS42L42](https://www.cirrus.com/products/cs42l42) amplifiers.
+I2C is used to interface with the [TAS2505](i2c#tas2505) and [CS42L42](i2c#cs42l42) amplifiers.
 To use these amplifiers, you will need to first configure them.
 
 TAS2505 is at I2C address `0x18` and CS42L42 is at `0x48`
@@ -75,13 +75,65 @@ All the examples follow the [TAS2505 Application Reference Guide](https://www.ti
 
 #### TAS2505 setup example
 
-
 ```C
+// Get TAS out of reset
+nrf_gpio_cfg_output(PIN_TAS_RST);
+nrf_gpio_pin_write(PIN_TAS_RST, 0);
+nrf_delay_ms(1); 
+nrf_gpio_pin_write(PIN_TAS_RST, 1);
+// After RST is released, no register writes should be performed within 1 ms.
+nrf_delay_ms(5); 
+
+i2c_set_address(I2C_ADDR_TAS);
+
+i2c_write(0x00, 0x00); 
+i2c_write(0x01, 0x01); // 0x00 / 0x01 software reset
+
+i2c_write(0x00, 0x01); 
+i2c_write(0x02, 0x04); // 0x01 / 0x02 LDO Control
+
+i2c_write(0x00, 0x00);
+i2c_write(0x04, 0x07); 
+i2c_write(0x05, 0x94); 
+i2c_write(0x06, 0x07); // P0 R6
+i2c_write(0x07, 0x00); // P0 R7
+i2c_write(0x08, 0x00); // P0 R8
+
+// delay 15 ms for PLL to lock -  see TAS3205 app reference 5.1
+nrf_delay_ms(15); 
+
+i2c_write(0x0b, 0x82); // NDAC powered up, NDAC = 2
+i2c_write(0x0c, 0x87); // MDAC Powered up, MDAC = 7
+i2c_write(0x0d, 0x00); // DAC OSR(9:0)-> DOSR=1024
+i2c_write(0x0e, 0x80); // DAC OSR(9:0)-> DOSR=128
+i2c_write(0x1b, 0x20); // Word length  = 24bit, BCLK is input
+
+i2c_write(0x1c, 0x00); // Data offset setting  = 0 BLCKs
+
+i2c_write(0x3c, 0x03); // DAC Signal Processing Block PRB_P3
+
+/* 
+Todo: setup DAC coefficients
+see 5.5 and 5.6 for examples
+see 6.1.4 fro DAC programmable Coeefients
+*/
+
+i2c_write(0x00, 0x01);
+i2c_write(0x01, 0x10); // REF, POR and LDO BGAP Control
+i2c_write(0x0A, 0x00); // Common Mode Control
+i2c_write(0x0C, 0x04); // HP Routing Selection
+i2c_write(0x18, 0x80); // AINL Volume Control
+i2c_write(0x00, 0x01);
+i2c_write(0x2E, 0x7F); // Speaker Volume Control
+
 ```
 
-### TAS2505 mute - unmute example
+#### TAS2505 mute - unmute example
+
+This is an example of how you can mute and unmute TAS2505, for example when playback starts or stops, or when you switch audio between the speaker and headphone out.
 
 ```C
+
 ```
 
 
