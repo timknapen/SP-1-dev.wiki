@@ -1,4 +1,4 @@
-Welcome to the SP-1-dev wiki!
+Welcome to the SP-1 developer wiki!
 
 *🧱This WIKI is under construction*
 

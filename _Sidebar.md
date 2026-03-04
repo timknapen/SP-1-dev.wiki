@@ -1,4 +1,4 @@
-### [Home](./)
+### [SP-1 Dev Docs](./)
 
 <img src="https://github.com/timknapen/SP-1-dev/blob/main/icon.png" alt="mr-WEEE illustration" width="64"/>
 
