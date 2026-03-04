@@ -27,6 +27,11 @@ Pins used for the battery charger:
 - `ISET` is the current monitoring output. While charging, the voltage at ISET reflects the actual charging current and can be used to monitor charge current. This pin is connected to a voltage divide on
 
 
+## Battery level
+
+The positive voltage of the battery is directly tied to `PIN_BATT_LEVEL` over a voltage divider. 
+You can use `NRF_SAADC_INPUT_AIN4` to read the battery voltage with SAADC.
+
 ## Reference
 
 [BQ24232 datasheet](https://www.ti.com/product/BQ24232) 
