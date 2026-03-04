@@ -17,7 +17,7 @@ These are the pins used for I2S on the nRF52840 (see stemplayer_pins.h)
 
 SP-1 uses 24 bit, 48Khz stereo audio over I2S. The I2S peripheral should be configured in slave mode because the master clock comes from the 3.072 MHz oscillator and LRCLK comes from the CS42L42. 
 
-The 3.072 MHz oscillator needs be enabled by setting `PIN_I2S_OSC_EN` high and CS42L42 has to be configured to generate the LRCLK, see [i2c](i2c#cs42l42).
+The 3.072 MHz oscillator needs to be enabled by setting `PIN_I2S_OSC_EN` high and CS42L42 has to be configured to generate the LRCLK, see [i2c](i2c#cs42l42).
 
 
 Example code of the i2s peripheral configuration (for the nRF5 legacy driver, nrfx uses the same defines internally):
