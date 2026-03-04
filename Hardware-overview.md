@@ -10,12 +10,12 @@
 
 ## Overview
 
-The main mcu in stem player is the wonderful [nRF52840](https://www.nordicsemi.com/Products/nRF52840), which surprisingly isn't used here for its well known BLE capabilities. There is no antenna connected to the MCU on the stem player PCB. All bluetooth functionality is provided by the [CYBT-353027-02](bt_module) module. 
+The main mcu in stem player is the wonderful [nRF52840](https://www.nordicsemi.com/Products/nRF52840), which surprisingly isn't used here for its well known BLE capabilities. There is no antenna connected to the MCU on the stem player PCB. All bluetooth functionality is provided by the [CYBT-353027-02](Bluetooth-Module) module. 
 The nRF52840 has an external crystal for the high frequency clock but synthesizes the LFCLK itself.
 
 ### Audio
 
-All audio runs over I2S at 48kHz, 24 bit stereo. The main clock for this comes from the 3.07 MHz oscillator marked A0XRD. [TAS2505](i2c) drives the speaker and is setup and controlled via I2C. The Cirrus [CS42L42](i2c) chip drives the headphones, provides the I2S LRCLK and is also setup via I2C. The [CYBT-353027-02](bt_module) Bluetooth/BLE module is configured via UART, but also receives audio via I2S.
+All audio runs over I2S at 48kHz, 24 bit stereo. The main clock for this comes from the 3.07 MHz oscillator marked A0XRD. [TAS2505](i2c) drives the speaker and is setup and controlled via I2C. The Cirrus [CS42L42](i2c) chip drives the headphones, provides the I2S LRCLK and is also setup via I2C. The [CYBT-353027-02](Bluetooth-Module) Bluetooth/BLE module is configured via UART, but also receives audio via I2S.
 
 ### General IO
 

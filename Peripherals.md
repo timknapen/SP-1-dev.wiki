@@ -20,5 +20,5 @@ Interfacing with the on board eMMC flash memory.
 ## [Battery charger](battery_charger)
 Interfacing with the BQ24232 battery charger.
 
-## [Bluetooth module](bt_module)
+## [Bluetooth module](Bluetooth-Module)
 Interfacing with the bluetooth module.

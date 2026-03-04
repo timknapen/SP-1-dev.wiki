@@ -12,4 +12,4 @@
 [PWM](pwm)  
 [SAADC](saadc)  
 [Battery Charger](battery_charger)  
-[Bluetooth module](bt_module)
+[Bluetooth module](Bluetooth-Module)
