@@ -143,4 +143,6 @@ This is an example of how you can mute and unmute TAS2505, for example when play
 
 [TAS2505 Application Reference Guide](https://www.ti.com/lit/ug/slau472c/slau472c.pdf)
 
+[nRF5 SDK v17.0.2 - TWIM driver](https://docs.nordicsemi.com/bundle/sdk_nrf5_v17.0.2/page/group_nrfx_twim.html)
+
 

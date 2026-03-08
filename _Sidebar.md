@@ -6,8 +6,8 @@
 ### [Hardware overview](Hardware-overview)
 
 ### [Peripherals](Peripherals)
-[I2S](i2s)  
-[I2C](i2c)  
+[I2S](I2S)  
+[I2C](I2C)  
 [PWM](pwm)  
 [SAADC](saadc)  
 [Battery Charger](Battery-charger)  
