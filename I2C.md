@@ -21,6 +21,7 @@ All the examples follow the [Cirrus Logic CS42L42 datasheet](https://statics.cir
 
 #### CS42L42 setup example
 
+This examples shows how to start up CS42L42 specifically for SP-1.
 See p.91: 5.1 Power-up sequence
 
 ```C
@@ -32,14 +33,14 @@ See p.91: 5.1 Power-up sequence
 This is an example of how you can mute and unmute CS42L42, for example when playback starts or stops, or when you switch audio between the speaker and headphone out.
 
 ```C
-i2c_set_address(I2C_ADDR_CIRRUS);
+i2c_set_address(I2C_ADDR_CS42L42);
 
 if(mute){ //mute
-    i2c_write8(0x00, 0x20);
-    i2c_write8(0x01, 0x0D); // 0x2001 HP Control : mute all
+    i2c_write(0x00, 0x20);
+    i2c_write(0x01, 0x0D); // 0x2001 HP Control : mute all
 }else{ // unmute
-    i2c_write8(0x00, 0x20);
-    i2c_write8(0x01, 0x01); // 0x2001 unmute headphones
+    i2c_write(0x00, 0x20);
+    i2c_write(0x01, 0x01); // 0x2001 unmute headphones
 }
 ```
 
@@ -50,6 +51,8 @@ See datasheet p.153: 7.9.8 Detect Status 1
 
 ```C
 uint8_t response;
+
+i2c_set_address(I2C_ADDR_CS42L42);
 
 i2c_write(0x00, 0x1b);
 i2c_read(0x77, &response, 1); // 0x1b77 Detect Status 1
@@ -115,7 +118,7 @@ i2c_write(0x3c, 0x03); // DAC Signal Processing Block PRB_P3
 /* 
 Todo: setup DAC coefficients
 see 5.5 and 5.6 for examples
-see 6.1.4 fro DAC programmable Coeefients
+see 6.1.4 fro DAC programmable coefficients
 */
 
 i2c_write(0x00, 0x01);
