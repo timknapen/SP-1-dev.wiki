@@ -2,7 +2,7 @@ Welcome to the SP-1 developer wiki!
 
 *🧱This WIKI is under construction*
 
-Will appear here soon:
+Slowly appearing here...
 
 - [Hardware overview](./Hardware-overview)
 - [Peripherals](./Peripherals)
@@ -11,8 +11,10 @@ Will appear here soon:
     - memory layout and linker setup instructions for bootloader
     - info about setup of clocks and main peripherals for use with bootloader, other gotchas
 - Uploading new stems
-    - SP-1 audio data format 
-    - stem upload protocol
+    - [SP-1 audio format](Audio-format)
+    - Stem upload protocol
 
 
+---
 
+*It'll be done when it's done*

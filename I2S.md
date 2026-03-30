@@ -45,7 +45,7 @@ Example code of the i2s peripheral configuration (for the nRF5 legacy driver, nr
   config.alignment =    NRF_I2S_ALIGN_LEFT;
 ```
 
-I have been using 256 samples (128 frames) buffers for i2s on SP-1.
+I have been using buffers of 256 samples (128 frames) for i2s on SP-1.
 
 
 # Reference

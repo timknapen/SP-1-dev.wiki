@@ -13,3 +13,6 @@
 [Battery Charger](Battery-charger)  
 [Bluetooth module](Bluetooth-Module)  
 *Todo: MIDI and PO Sync*
+
+### Data structure
+[SP-1 Audio format](Audio-format)
