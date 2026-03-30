@@ -1,6 +1,6 @@
 
 This is the way the audio data is structured on the eMMC flash memory of the SP-1.
-There is no filesystem, simply a list songs with title and artist names and a memory offset and length expressed in sectors.
+There is no filesystem, simply a list of songs with title and artist names and a memory offset and length expressed in sectors.
 
 - 24 bit 48kHz audio
 - 8192 byte sectors containing 340 audio frames each
@@ -56,7 +56,7 @@ A **song** is split in **sectors**
 A **sector** contains 
 - 340 **audio frames** = 7.083ms of audio at 48 kHz
 - 2 bytes of timing/sync data (bytes 2040, 2041)
-- 2 unknown bytes relating to timing (bytes 2042, 2043)
+- 2 bytes encoding tempo (bytes 2042, 2043)
 - 4 bytes of LED data (bytes 2044-2047)
 
 A sector is split up in 4 x 2048 byte **blocks**
@@ -76,9 +76,8 @@ A **block** contains
 
 An **audio frame** contains 
 - 4 stereo **stem frames**
-- 8 24 bit samples
 
-Frames are not ordered sequentially inside a sector, but split up along the 4 blocks of sector like so:
+Audio frames are not ordered sequentially inside a sector, but split up along the 4 blocks of a sector like so:  
 (blocks are ordered 0, 2, 1, 3)
 
 ```
