@@ -11,6 +11,8 @@ Slowly appearing here...
     - memory layout and linker setup instructions for bootloader
     - info about setup of clocks and main peripherals for use with bootloader, other gotchas
 - Uploading new stems
+    - [Data structure](Data-Structure)
+    - [Album metadata](Album-metadata-format)
     - [SP-1 audio format](Audio-format)
     - Stem upload protocol
 
