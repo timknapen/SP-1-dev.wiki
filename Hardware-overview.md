@@ -1,4 +1,6 @@
 
+![SP-1 internals](https://github.com/timknapen/SP-1-dev/blob/main/img/pcb_web.jpg)
+
 ## Main components
 
 - [nRF52840](https://www.nordicsemi.com/Products/nRF52840) - Nordic ARM Cortex M4 32 bit MCU at 64 MHz, 1 MB flash and 256 kB RAM
