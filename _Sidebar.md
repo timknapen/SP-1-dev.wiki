@@ -14,5 +14,6 @@
 [Bluetooth module](Bluetooth-Module)  
 *Todo: MIDI and PO Sync*
 
-### Data structure
+### [Data structure](Data-Structure)
+[Album metadata](Album-metadata-format)
 [SP-1 Audio format](Audio-format)
