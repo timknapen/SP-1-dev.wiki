@@ -12,8 +12,8 @@
 [SAADC](saadc)  
 [Battery Charger](Battery-charger)  
 [Bluetooth module](Bluetooth-Module)  
-*Todo: MIDI and PO Sync*
+*Todo: MIDI and PO Sync*  
 
-### [Data structure](Data-Structure)
-[Album metadata](Album-metadata-format)
-[SP-1 Audio format](Audio-format)
+### [Data structure](Data-Structure)  
+[Album metadata](Album-metadata-format)  
+[SP-1 Audio format](Audio-format)  
