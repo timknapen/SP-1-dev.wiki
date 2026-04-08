@@ -20,9 +20,8 @@ Interfacing with the BQ24232 battery charger.
 ## [Bluetooth module](Bluetooth-Module)
 Interfacing with the bluetooth module.
 
-
-## Todo: [eMMC](emmc)
+## *Todo: eMMC*
 Interfacing with the on board eMMC flash memory.
 
-## Todo: MIDI / PO sync
+## *Todo: MIDI / PO sync*
 Sending out MIDI or Pocket Operator sync over the second headphone jack
