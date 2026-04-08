@@ -14,14 +14,15 @@ PWM setup for driving the LEDs.
 ## [SAADC](saadc)
 SAADC setup for reading ladders, faders and battery level.
 
-## [eMMC](emmc)
-Interfacing with the on board eMMC flash memory.
-
 ## [Battery charger](Battery-charger)
 Interfacing with the BQ24232 battery charger.
 
 ## [Bluetooth module](Bluetooth-Module)
 Interfacing with the bluetooth module.
+
+
+## Todo: [eMMC](emmc)
+Interfacing with the on board eMMC flash memory.
 
 ## Todo: MIDI / PO sync
 Sending out MIDI or Pocket Operator sync over the second headphone jack
