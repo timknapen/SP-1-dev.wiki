@@ -13,6 +13,7 @@
 [Battery Charger](Battery-charger)  
 [Bluetooth module](Bluetooth-Module)  
 *Todo: MIDI and PO Sync*  
+*Todo: eMMC*  
 
 ### [Data structure](Data-Structure)  
 [Album metadata](Album-metadata-format)  
